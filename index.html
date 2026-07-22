@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ghufran Husain | Web Developer Portfolio</title>
+
+    <!-- SEO / Social share preview: update the URLs below once you deploy -->
+    <meta name="description" content="Ghufran Husain – Web Developer portfolio showcasing React, Java, and MERN stack projects." />
+    <meta property="og:title" content="Ghufran Husain | Web Developer" />
+    <meta property="og:description" content="Front-end & back-end developer portfolio – projects, skills, resume." />
+    <meta property="og:image" content="images/my-pic.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yourdomain.com" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="shortcut icon" href="images/gh-logo1.png" type="image/x-icon" />
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="media.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="logo"><img src="images/gh-logo1.png" alt="Ghufran Husain logo" /></div>
+      <nav>
+        <ul class="nav-link">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <a href="mailto:ghufranhusain9@gmail.com"
+        ><button class="hire-btn">Hire Me</button></a
+      >
+    </header>
+
+    <section class="my" id="home">
+      <div class="my-text">
+        <h1 style="font-size: 1.5rem">
+          Hi, I Am <br />Ghufran Husain,<br /><span
+            class="typing"
+            style="font-size: 2.5rem"
+            >Web Developer...</span
+          >
+        </h1>
+        <p>
+          As a skilled web developer, I specialize in designing, coding, and
+          maintaining responsive websites that adapt seamlessly across all
+          devices. My expertise includes front-end and back-end development,
+          ensuring optimal performance, user-friendly interfaces, and clean,
+          efficient code. I stay updated with the latest web technologies to
+          deliver modern, functional web solutions.
+        </p>
+
+        <div class="button">
+          <a href="resume.pdf" class="btn cv" target="_blank">Download CV</a>
+        </div>
+        <div class="social-icons">
+          <a href="https://github.com/ghufran-786" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/ghufran-husain-458ba6252" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <!-- Twitter/X and Facebook icons removed for now — add back with real links whenever ready -->
+        </div>
+      </div>
+      <div class="my-image">
+        <img src="images/my-pic.png" alt="Ghufran Husain" />
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="about-content">
+        <h2>About Me</h2>
+        <p>
+          I’m Ghufran Husain, a passionate and detail-oriented web developer
+          with a focus on building responsive, user-friendly websites. With
+          proficiency in front-end and back-end technologies, I create seamless
+          digital experiences and ensure performance optimization across
+          devices. I love transforming ideas into interactive, functional web
+          solutions.
+        </p>
+        <p>
+          I continuously explore new technologies and aim to write clean,
+          maintainable code. Whether working on a personal project or
+          collaborating on a team, I always strive to deliver high-quality
+          results that align with user needs and business goals.
+        </p>
+      </div>
+      <div>
+        <img src="images/about-img.jpg" alt="Ghufran Husain working on a project" class="about-img" />
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <h2>My Projects</h2>
+      <div class="projects-container">
+        <div class="project-card">
+          <h3>Expense Tracker</h3>
+          <p>
+            A full-stack MERN application to manage and visualize expenses with
+            authentication.
+          </p>
+          <span class="project-link project-link--disabled">Coming Soon</span>
+        </div>
+        <div class="project-card">
+          <h3>Foodified – Food Delivery App</h3>
+          <p>
+            A MERN-stack food delivery platform with JWT authentication, Redux
+            cart management, Stripe payments, and an AI-powered chatbot for
+            customer engagement.
+          </p>
+          <a href="https://foodified-frontend-1tfh.vercel.app" class="project-link" target="_blank" rel="noopener">View Project</a>
+        </div>
+        <div class="project-card">
+          <h3>Portfolio Website</h3>
+          <p>
+            This personal portfolio site showcasing my skills, resume, and
+            projects with a modern responsive UI.
+          </p>
+          <span class="project-link project-link--disabled">Coming Soon</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills">
+      <h2>My Skills</h2>
+      <div class="skills-container">
+        <div class="skill-card">
+          <i class="fa-brands fa-html5 skill-icon"></i>
+          <h3>HTML5</h3>
+        </div>
+        <div class="skill-card">
+          <i class="fa-brands fa-css3-alt skill-icon"></i>
+          <h3>CSS3</h3>
+        </div>
+        <div class="skill-card">
+          <i class="fa-brands fa-js skill-icon"></i>
+          <h3>JavaScript</h3>
+        </div>
+        <div class="skill-card">
+          <i class="fa-brands fa-java skill-icon"></i>
+          <h3>Java</h3>
+        </div>
+        <div class="skill-card">
+          <i class="fa-brands fa-python skill-icon"></i>
+          <h3>Python</h3>
+        </div>
+        <div class="skill-card">
+          <i class="fa-solid fa-database skill-icon"></i>
+          <h3>MySQL</h3>
+        </div>
+        <div class="skill-card">
+          <i class="fa-brands fa-git-alt skill-icon"></i>
+          <h3>Git</h3>
+        </div>
+        <div class="skill-card">
+          <i class="fa-brands fa-react skill-icon"></i>
+          <h3>React.js</h3>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      function toggleMenu() {
+        document.querySelector(".nav-link").classList.toggle("active");
+      }
+      
+    </script>
+
+  </body>
+</html>

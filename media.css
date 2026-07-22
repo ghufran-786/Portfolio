@@ -1,0 +1,114 @@
+/* 💻 Tablet Responsive */
+@media screen and (max-width: 1024px) {
+  .my-text {
+    margin-left: 40px;
+  }
+
+  .my-image {  
+    height: 350px;
+    width: 350px;
+    margin-right: 20px;
+
+  }
+
+  .about img {
+    height: 380px;
+    width: 320px;
+  }
+}
+
+/* 📱 Mobile Responsive (346px × 565px) */
+@media screen and (max-width: 576px) {
+  /* Header */
+  .nav {
+    padding: 1rem;
+    justify-content: space-between;
+  }
+
+  .logo {
+    margin-left: 0;
+  }
+
+  .logo img {
+    height: 50px;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-link {
+    display: none;
+    position: absolute;
+    top: 70px;
+    right: 10px;
+    flex-direction: column;
+    background: #1a1a1a;
+    width: 180px;
+    border-radius: 8px;
+    padding: 1rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  }
+
+  .nav-link.active {
+    display: flex;
+    gap: 1rem;
+  }
+
+  .hire-btn {
+    position: fixed;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    border-radius: 25px;
+    padding: 0.8rem;
+    z-index: 2000;
+  }
+
+  /* Section: My */
+  .my {
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+
+  .my-text {
+    margin-left: 0;
+    margin-bottom: 2rem;
+  }
+
+  .my-image {
+    height: 280px;
+    width: 280px;
+    margin: 0 auto;
+  }
+
+  /* Section: About */
+  .about {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+  }
+
+  .about-content {
+    order: 1;
+  }
+
+  .about img {
+    order: 2;
+    height: 250px;
+    width: 220px;
+  }
+
+  /* Section: Projects */
+  .projects-container {
+    grid-template-columns: 1fr;
+  }
+
+  /* Section: Skills */
+  .skills-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+}
